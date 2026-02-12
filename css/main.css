@@ -1,6 +1,6 @@
 /******** GLOBAL STYLES ********/
 html {
- font-size: 16px;
+	font-size: 16px;
 }
 
 body {
@@ -67,7 +67,6 @@ header h1 span {
 }
 
 header nav {
-	
 	padding: 20px 0;
 }
 
@@ -121,26 +120,19 @@ header nav ul li a {
 .section-two,
 .section-three {
 	box-sizing: border-box;
-	/***width: 100%;***/
-	/**padding: 0 40px;***/
 }
 
 .section-one {
 	width: 100%;
-	border-bottom: 5px solid #EEE;
-	/***width: 29%;***/
 }
 
 .section-two {
-	/***width: 42%;***/
-	/***border-left: 5px solid #EEE;
-	border-right: 5px solid #EEE;***/
+	border-top: 5px solid #EEE;
 	border-bottom: 5px solid #EEE;
 	width: 100%;
 }
 
 .section-three {
-	/***width: 29%;***/
 	width: 100%;
 }
 
@@ -164,7 +156,6 @@ header nav ul li a {
 footer {
 	display: flex;
 	justify-content: center;
-	/***text-align: center;***/
 	margin-top: 8px;
 }
 
@@ -173,4 +164,57 @@ footer span {
 	text-transform: lowercase;
 	color: #45610E;
 	font-size: .88rem;
+}
+
+/****** TABLET STYLES *****/
+@media all and (min-width: 768px) {
+	.bottom-section .content-wrapper {
+		justify-content: space-evenly;
+	}
+
+	.section-one {
+		width: 26%;
+	}
+
+	.section-two {
+		width: 40%;
+		border-top: none;
+		border-left: 5px solid #EEE;
+		border-right: 5px solid #EEE;
+		border-bottom: none;
+		padding: 0 30px;
+	}
+
+	.section-three {
+		width: 26%;
+	}
+}
+
+/***** DESKTOP STYLES *****/
+@media all and (min-width: 1200px) {
+	body {
+		font-size: 1 em;
+	}
+
+	header .content-wrapper {
+		justify-content: space-between;
+		align-items: center;
+		padding: 20px 0;
+	}
+
+	header h1 {
+		border-bottom: none;
+		width: 30%;
+		padding: 0;
+		text-align: left;
+	}
+
+	header nav {
+		width: 21%
+	}
+
+	header nav ul {
+		display: flex;
+		justify-content: space-between;
+	}
 }
