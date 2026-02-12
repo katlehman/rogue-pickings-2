@@ -43,6 +43,7 @@ h4 {
 }
 
 p {
+	font-size: 1 rem;
 	line-height: 2.25rem;
 }
 
@@ -121,7 +122,7 @@ header nav ul li a {
 .section-three {
 	box-sizing: border-box;
 	/***width: 100%;***/
-	padding: 0 40px;
+	/**padding: 0 40px;***/
 }
 
 .section-one {
@@ -155,7 +156,7 @@ header nav ul li a {
 .menu-list li {
 	color: #45610E;
 	font-size: 1rem;
-	line-height: 2.25rem;
+	line-height: 36px;
 }
 
 /******** FOOTER STYLES ********/
@@ -163,7 +164,7 @@ header nav ul li a {
 footer {
 	display: flex;
 	justify-content: center;
-	text-align: center;
+	/***text-align: center;***/
 	margin-top: 8px;
 }
 
